@@ -23,8 +23,8 @@ The main code is tt_um_Dec7sgm.v and it instances the following codes:
 
 This is a purely combinational circuit; therefore, the truth table, which defines the entire behavior of the circuit, is presented below:
 
-CE  TST  CC_CA  bcd   segment  comments
-0    0     0	0000  0111111  #0 for common cathode func
+CE    TST    CC_CA    bcd    segment    comments            
+0     0        0      0000   0111111    #0 for common cathode func
 0    0     0	0001  0000110  #1 for common cathode func
 0    0     0	0010  1011011  #2 for common cathode func
 0    0     0    0011  1001111  #3 for common cathode func
