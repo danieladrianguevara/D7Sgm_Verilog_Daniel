@@ -1,9 +1,9 @@
 # Tiny Tapeout project information
 project:
-  title:        ""      # Project title
-  author:       ""      # Your name
-  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  ""      # One line description of what your project does
+  title:        "Dec7sgm"      # Project title
+  author:       "Daniel Guevara"      # Your name
+  discord:      "danieladrianguevara"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "7 Segment Decoder for AC and CC display, from binary to hexadecimal number"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
@@ -11,35 +11,36 @@ project:
   tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 6x2 or 8x2
 
   # Your top module name must start with "tt_um_". Make it unique by including your github username:
-  top_module:  "tt_um_example"
+  top_module:  "tt_um_Dec7sgm"
 
   # List your project's source files here.
   # Source files must be in ./src and you must list each source file separately, one per line.
   # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
   source_files:
-    - "project.v"
+    - "Dec7sgm_CC.v"
+    - "Dec7sgm_func.v"
 
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
-  ui[2]: ""
-  ui[3]: ""
-  ui[4]: ""
-  ui[5]: ""
-  ui[6]: ""
+  ui[0]: "CE"
+  ui[1]: "TST"
+  ui[2]: "CC_AC"
+  ui[3]: "bcd[0]"
+  ui[4]: "bcd[1]"
+  ui[5]: "bcd[2]"
+  ui[6]: "bcd[3]"
   ui[7]: ""
 
   # Outputs
-  uo[0]: ""
-  uo[1]: ""
-  uo[2]: ""
-  uo[3]: ""
-  uo[4]: ""
-  uo[5]: ""
-  uo[6]: ""
+  uo[0]: "seg[0]"
+  uo[1]: "seg[1]"
+  uo[2]: "seg[2]"
+  uo[3]: "seg[3]"
+  uo[4]: "seg[4]"
+  uo[5]: "seg[5]"
+  uo[6]: "seg[6]"
   uo[7]: ""
 
   # Bidirectional pins
