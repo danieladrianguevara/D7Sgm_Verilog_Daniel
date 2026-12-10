@@ -6,9 +6,9 @@ SIM ?= icarus
 FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
-PROJECT_SOURCES = tt_um_Dec7sgm.v
-                  Dec7sgm_CC.v
-                  Dec7sgm_func.v
+PROJECT_SOURCES = tt_um_Dec7sgm.v \
+                  Dec7sgm_CC.v \
+                  Dec7sgm_func.v \
 
 ifneq ($(GATES),yes)
 
