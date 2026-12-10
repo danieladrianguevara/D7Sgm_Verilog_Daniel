@@ -25,13 +25,13 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: "CE"
-  ui[1]: "TST"
-  ui[2]: "CC_AC"
-  ui[3]: "bcd[0]"
-  ui[4]: "bcd[1]"
-  ui[5]: "bcd[2]"
-  ui[6]: "bcd[3]"
+  ui[0]: "bcd[0]"
+  ui[1]: "bcd[1]"
+  ui[2]: "bcd[2]"
+  ui[3]: "bcd[3]"
+  ui[4]: "CE"
+  ui[5]: "TST"
+  ui[6]: "CC_AC"
   ui[7]: ""
 
   # Outputs
