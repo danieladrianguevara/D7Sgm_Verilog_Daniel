@@ -14,10 +14,10 @@ module tb ();
   end
 
   // Wire up the inputs and outputs:
-  reg CE;
-  reg TST;
-  reg CC_AC;
-  reg [3:0] bcd;
+   reg CE;
+   reg TST;
+   reg CC_AC;
+   reg [3:0] bcd;
    reg [7:0] segment;
    
 `ifdef GL_TEST
