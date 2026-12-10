@@ -17,8 +17,9 @@ module tb ();
   reg CE;
   reg TST;
   reg CC_AC;
-   reg [3:0] bcd;
-   reg [6:0] segment;
+  reg [3:0] bcd;
+   reg [7:0] segment;
+   
 `ifdef GL_TEST
   wire VPWR = 1'b1;
   wire VGND = 1'b0;
@@ -33,11 +34,14 @@ module tb ();
       .VGND(VGND),
 `endif
 
-     .CE  (CE),            // Dedicated input
-     .TST (TST),           // Dedicated input
-      .CC_AC (CC_AC),      // Dedicated input
-     .bcd(bcd),            // Dedicated inputs
-     .segment (segment),   // Dedicated outputs
+     .ui_in({1'b0, CC_AC, TST, CE, bcd}),          // Dedicated inputs
+     .uo_out(segment),                             // Dedicated outputs
+     .uio_in(),
+     .uio_out(),
+     .uio_oe(),
+     .ena(),
+     .clk(),
+     .rst_n()
   );
 
 endmodule
